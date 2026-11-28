@@ -155,7 +155,7 @@ jcl-over-slf4j                      2.0.16                                     j
 jdom2                               2.0.6.1                                    java-archive                  
 jna                                 5.15.0                                     java-archive                  
 jna-platform                        5.15.0                                     java-archive                  
-jq                                  1.7.1-r0                                   apk                           
+jq                                  1.8.2-r0                                   apk                           
 jrt-fs                              17.0.18                                    java-archive                  
 jsoup                               1.18.1                                     java-archive                  
 jsr305                              3.0.2                                      java-archive                  
@@ -182,10 +182,10 @@ libdeflate                          1.22-r0                                    a
 libdovi                             3.3.1-r0                                   apk                           
 libdrm                              2.4.123-r1                                 apk                           
 libeconf                            0.6.3-r0                                   apk                           
-libexpat                            2.10.0-r0                                  apk                           
-libffi                              3.4.7-r0                                   apk                           
+libexpat                            2.11.0-r0                                  apk                           
+libffi                              3.8.2-r0                                   apk                           
 libflac                             1.4.3-r1                                   apk                           
-libfontenc                          1.1.8-r0                                   apk                           
+libfontenc                          1.1.10-r0                                  apk                           
 libgcc                              14.2.0-r4                                  apk                           
 libgomp                             14.2.0-r4                                  apk                           
 libhwy                              1.0.7-r0                                   apk                           
